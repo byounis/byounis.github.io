@@ -1,0 +1,8 @@
+# Local preview output and Jekyll caches
+/.jekyll-preview/
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/
+
+# Local IDE settings (existing tracked files are unaffected)
+/.idea/

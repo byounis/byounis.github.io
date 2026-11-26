@@ -79,7 +79,7 @@ h6 {
     text-transform: uppercase;
     font-family: {{ site.data.template.font.primary }};
     font-weight: 700;
-    color: #fff;
+    color: #212121;
     background-color: #{{ site.data.template.color.primary }};
 }
 
@@ -89,7 +89,7 @@ h6 {
 .btn-primary.active,
 .open .dropdown-toggle.btn-primary {
     border-color: #{{ site.data.template.color.primary }};
-    color: #fff;
+    color: #212121;
     background-color: #{{ site.data.template.color.secondary }};
 }
 
@@ -131,7 +131,7 @@ fieldset[disabled] .btn-primary.active {
     font-family: {{ site.data.template.font.primary }};
     font-size: 18px;
     font-weight: 700;
-    color: #fff;
+    color: #212121;
     background-color: #{{ site.data.template.color.primary }};
 }
 
@@ -141,7 +141,7 @@ fieldset[disabled] .btn-primary.active {
 .btn-xl.active,
 .open .dropdown-toggle.btn-xl {
     border-color: #{{ site.data.template.color.primary }};
-    color: #fff;
+    color: #212121;
     background-color: #{{ site.data.template.color.secondary }};
 }
 
@@ -229,13 +229,13 @@ fieldset[disabled] .btn-xl.active {
 
 .navbar-default .navbar-nav>.active>a {
     border-radius: 0;
-    color: #fff;
+    color: #212121;
     background-color: #{{ site.data.template.color.primary }};
 }
 
 .navbar-default .navbar-nav>.active>a:hover,
 .navbar-default .navbar-nav>.active>a:focus {
-    color: #fff;
+    color: #212121;
     background-color: #{{ site.data.template.color.secondary }};
 }
 

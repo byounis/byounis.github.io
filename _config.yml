@@ -2,7 +2,7 @@ url: https://byounis.github.io
 baseurl: 
 
 # Site settings
-title: Bassem's Portfolio
+title: Bassem Younis
 email: byounis0@gmail.com
 description: "Bassem's Game Development Portfolio"
 
@@ -11,7 +11,7 @@ description: "Bassem's Game Development Portfolio"
 people:
 - name: Bassem Younis
   pic: 1
-  position: Senior Unity Engineer @ Parallel Studios
+  position: Senior Unity Engineer
   social:
     - title: linkedin
       url: https://www.linkedin.com/in/bassemyounis/

@@ -7,7 +7,7 @@ date: 2024-05-01
 img: ParallelTCG.jpg
 thumbnail: ParallelTCG.jpg
 alt: image-alt
-project-date: June 2024 - Present
+project-date: May 2024 - November 2026
 company: Parallel Studios
 link: https://parallel.life/
 category: Game Development

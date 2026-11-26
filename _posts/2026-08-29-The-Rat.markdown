@@ -1,0 +1,15 @@
+---
+title: "The Rat"
+subtitle: Godot | GDScript | Narrative
+layout: default
+modal-id: 10
+date: 2026-08-29
+img: the-rat.png
+thumbnail: the-rat.png
+alt: "The Rat cover art"
+project-date: 2026 - Present
+company: Personal
+link: https://bindingpact.itch.io/the-rat
+category: Game Development
+description: "A weekend game jam turned passion project. I'm the solo developer of this choice-driven narrative game, built in Godot with GDScript, exploring an undercover mob story with multiple endings."
+---
